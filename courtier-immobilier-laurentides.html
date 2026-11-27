@@ -85,6 +85,8 @@
   header{background:#000e35;color:#f7f5ee}
   .nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:1rem}
   .nav img{height:42px;width:auto;display:block}
+  .nav .brand{display:flex;align-items:center;gap:.6rem;text-decoration:none}
+  .brand-tag{font-size:.58rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(247,245,238,.6);border-left:1px solid rgba(247,245,238,.3);padding-left:.6rem;line-height:1.25;max-width:82px}
   .nav a.back{font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#f7f5ee;text-decoration:none}
   .nav a.back:hover{color:#fff;text-decoration:underline}
   .crumbs{font-size:.8rem;color:var(--ink-soft);margin:0 0 2rem}
@@ -115,6 +117,7 @@
   .why{padding:0;margin:0}
   .why li:last-child{border-bottom:1px solid var(--line)}
   .why b{color:var(--ink)}
+  .why-source{margin:.9rem 0 0;font-size:.74rem;color:var(--ink-soft)}
   .cta{background:#000e35;color:#f7f5ee}
   .cta h2{color:#f7f5ee}
   .cta .eyebrow{color:#f7f5ee}
@@ -136,7 +139,7 @@
 </head>
 <body>
 <header><div class="wrap nav">
-  <a href="/" aria-label="Accueil : El Amine Ghalem, RE/MAX Alliance"><img src="remax-alliance-logo.png" width="125" height="42" alt="RE/MAX Alliance"></a>
+  <a href="/" class="brand" aria-label="Accueil : El Amine Ghalem, RE/MAX Alliance, agence immobilière"><img src="remax-alliance-logo.png" width="125" height="42" alt="RE/MAX Alliance"><span class="brand-tag">Agence immobilière</span></a>
   <a class="back" href="/">El Amine Ghalem</a>
 </div></header>
 
@@ -217,11 +220,12 @@
       <h2>Pourquoi travailler avec <em>El Amine</em> dans les Laurentides</h2>
     </div>
     <ul class="why">
-      <li><b>Depuis 2010 :</b> plus de 15 ans comme courtier immobilier résidentiel et commercial, avec l'agence RE/MAX Alliance.</li>
+      <li><b>Depuis 2010 :</b> plus de 15 ans comme courtier immobilier résidentiel et commercial, avec RE/MAX Alliance, agence immobilière.</li>
       <li><b>350+ transactions :</b> premier achat, vente d'un plex, succession, vente et achat coordonnés.</li>
       <li><b>Un prix honnête :</b> établi à partir des ventes comparables réelles de votre secteur.</li>
       <li><b>5,0 sur Google :</b> des clients qui reviennent pour leur prochaine propriété.</li>
     </ul>
+    <p class="why-source">Années d'expérience et nombre de transactions : registre de ventes d'El Amine Ghalem, disponible sur demande. Note Google : moyenne des avis Google vérifiés.</p>
   </div></section>
 
   <section class="cta"><div class="wrap">
