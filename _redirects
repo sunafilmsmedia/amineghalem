@@ -1,0 +1,10 @@
+# Anciennes URLs du site précédent (structure /fr/...) — redirigées
+# vers l'équivalent le plus proche sur le nouveau site, plutôt que 404.
+/fr/temoignages.html                           /#avis            301
+/fr/articles                                   /                 301
+/fr/articles/*                                 /                 301
+/fr/outils/calculatrice-hypothecaire.html      /acheteur.html    301
+/fr/outils/*                                   /acheteur.html    301
+
+# Filet de sécurité : toute autre ancienne URL /fr/... encore indexée ou liée
+/fr/*                                          /                 301
